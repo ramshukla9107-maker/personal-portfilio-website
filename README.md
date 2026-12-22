@@ -48,7 +48,6 @@ How to Run Locally
 Connect With Me
 
 - GitHub: https://github.com/ramshukla9107-maker
-- LinkedIn: Add your LinkedIn profile link here.
 
 Author
 
